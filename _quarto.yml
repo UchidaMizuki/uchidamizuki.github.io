@@ -18,6 +18,8 @@ website:
         href: publications.qmd
       - text: Software
         href: software.qmd
+      - text: Blog
+        href: https://uchidamizuki.com/blog/
     right:
       - icon: github
         aria-label: GitHub
