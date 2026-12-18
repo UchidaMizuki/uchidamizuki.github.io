@@ -11,6 +11,9 @@ website:
   favicon: logo.png
   open-graph: true
   search: false
+  # Same GA4 property as the blog (UchidaMizuki/blog), so the whole domain is
+  # measured in one place.
+  google-analytics: "G-3NGKDDYEYX"
   navbar:
     pinned: true
     left:
