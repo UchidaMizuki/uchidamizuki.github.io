@@ -39,6 +39,11 @@ format:
     toc: false
     anchor-sections: false
     link-external-newwindow: true
+    # Cloudflare Web Analytics (cookieless). The same token goes in the blog
+    # (UchidaMizuki/blog), so the whole domain is measured as one site.
+    include-after-body:
+      text: |
+        <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6e1c72a709b54ecf85b3938ea2152d3c"}'></script><!-- End Cloudflare Web Analytics -->
 
 babelquarto:
   languagecodes:
