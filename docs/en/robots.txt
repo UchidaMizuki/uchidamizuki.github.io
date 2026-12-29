@@ -1,1 +1,4 @@
-Sitemap: https://uchidamizuki.com/en/sitemap.xml
+# Crawlers only read robots.txt at the host root, so the blog's sitemap
+# (a separate repo served at /blog) is listed here too.
+Sitemap: https://uchidamizuki.com/sitemap.xml
+Sitemap: https://uchidamizuki.com/blog/sitemap.xml
